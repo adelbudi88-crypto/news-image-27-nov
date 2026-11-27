@@ -21,3 +21,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Entry image note: entry.png is generated deterministically by
+tools/draw.py from the 50-story manifest in that file; see README.md.
+News content is factual reporting of 27 November 2026 events, with
+sources credited on the page itself.
