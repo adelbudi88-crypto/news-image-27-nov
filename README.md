@@ -1,8 +1,8 @@
 # The World in One Page — Friday 27 November 2026
 
-[![news-image-20261127](https://img.shields.io/badge/news--image--20261127-live-brightgreen)](https://make.fun/c/news-image-20261127)
-[![prize $100](https://img.shields.io/badge/prize-%24100%20top%2050-gold)](https://make.fun/c/news-image-20261127)
-[![deadline 29 Nov 2026](https://img.shields.io/badge/deadline-29%20Nov%202026%2007%3A00%20WIB-red)](https://make.fun/c/news-image-20261127)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/adelbudi88-crypto/news-image-27-nov/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/adelbudi88-crypto/news-image-27-nov/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 A make.fun entry for **news-image-20261127**: sum up 27 November's world news in one image.
 
